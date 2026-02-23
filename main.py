@@ -6,7 +6,7 @@ import pandas as pd
 import os
 from augment_image import augment_image
 
-DATASET_PATH = "D:/1csm/Interns/Hexart/Nose Prints"
+DATASET_PATH = "P:/NosePrints/Nose_Prints"
 
 # ---------------- RETINEX ----------------
 def multi_scale_retinex(img, sigmas=[15, 80, 250]):
